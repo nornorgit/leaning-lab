@@ -9,3 +9,5 @@ GitHub + WSL + Azure学習環境
 testブランチで更新
 testブランチで編集しました。
 
+##自己紹介
+NORのGitHUB学習環境です。
