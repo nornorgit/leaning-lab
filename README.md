@@ -7,3 +7,5 @@ GitHub + WSL + Azure学習環境
 
 ##ブランチ学習
 testブランチで更新
+testブランチで編集しました。
+
